@@ -1,0 +1,6 @@
+{
+  "name": "SmartPath AI",
+  "description": "SmartPath AI is a bilingual (Indonesian & English) academic bridging portal with an AI-powered interactive Study Plan planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
